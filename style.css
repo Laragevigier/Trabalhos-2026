@@ -1,0 +1,40 @@
+body {
+  background-color: #e6ccff;
+  color: #2d2d2d;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.botao {
+  background-color: #d8b4fe;
+  color: #2d2d2d;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  transform: scale(1.05);
+}
+
+.botao.ativo {
+  background-color: #7c3aed;
+  color: white;
+  font-weight: bold;
+}
+
+.aba {
+  display: none;
+  margin-top: 20px;
+}
+
+.aba.ativo {
+  display: block;
+}
